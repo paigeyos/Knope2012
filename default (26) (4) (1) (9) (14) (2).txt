@@ -1,0 +1,1456 @@
+
+// Generated mapping code
+(function(e,t,n,r,i){function s(e,t,n,r){r=r instanceof Array?r:[];var i={};for(var s=0;s<r.length;s++){i[r[s]]=true}var o=function(e){this.element=e};o.prototype=n;e.fn[t]=function(){var n=arguments;var r=this;this.each(function(){var s=e(this);var u=s.data("plugin-"+t);if(!u){u=new o(s);s.data("plugin-"+t,u);if(u._init){u._init.apply(u,n)}}else if(typeof n[0]=="string"&&n[0].charAt(0)!="_"&&typeof u[n[0]]=="function"){var a=Array.prototype.slice.call(n,1);var f=u[n[0]].apply(u,a);if(n[0]in i){r=f}}});return r}}var o=370,u=215,a=10;var f={stateStyles:{fill:"#333",stroke:"#666","stroke-width":1,"stroke-linejoin":"round",scale:[1,1]},stateHoverStyles:{fill:"#33c",stroke:"#000",scale:[1.1,1.1]},stateSpecificStyles:{},stateSpecificHoverStyles:{},click:null,mouseover:null,mouseout:null,clickState:{},mouseoverState:{},mouseoutState:{},showLabels:true,labelWidth:20,labelHeight:15,labelGap:6,labelRadius:3,labelBackingStyles:{fill:"#333",stroke:"#666","stroke-width":1,"stroke-linejoin":"round",scale:[1,1]},labelBackingHoverStyles:{fill:"#33c",stroke:"#000"},stateSpecificLabelBackingStyles:{},stateSpecificLabelBackingHoverStyles:{},labelTextStyles:{fill:"#fff",stroke:"none","font-weight":300,"stroke-width":0,"font-size":"10px"},labelTextHoverStyles:{},stateSpecificLabelTextStyles:{},stateSpecificLabelTextHoverStyles:{}};var l={_init:function(t){this.options={};e.extend(this.options,f,t);var n=this.element.width();var i=this.element.height();var s=this.element.width()/o;var l=this.element.height()/u;this.scale=Math.min(s,l);this.labelAreaWidth=Math.ceil(a/this.scale);var c=o+Math.max(0,this.labelAreaWidth-a);this.paper=r(this.element.get(0),c,u);this.paper.setSize(n,i);this.paper.setViewBox(-500, -254, 2, 925, false);this.stateHitAreas={};this.stateShapes={};this.topShape=null;this._initCreateStates();this.labelShapes={};this.labelTexts={};this.labelHitAreas={};if(this.options.showLabels){this._initCreateLabels()}},_initCreateStates:function(){var t=this.options.stateStyles;var n=this.paper;var r={"R":"m 275.68202,116.80934 -2.22357,-3.95644 -8.06386,2.19269 -3.91869,0.048 -3.92213,0.0137 -3.94271,0.048 -3.92556,0.003 0.0721,6.10795 0.003,2.48436 -4.30988,-1.60934 -4.33389,-1.6265 -5.1094,-1.87013 -5.59667,-2.01425 -3.05054,4.82802 0.80295,2.23729 6.63982,1.25591 7.06875,4.76282 0.10294,9.38497 0.79953,15.44487 -0.0206,5.91578 0.0275,3.13633 -8.59573,0.0412 0.0343,3.35937 0.0583,3.253 -4.42311,-0.0309 0.0275,3.24614 0.003,3.16378 0.0103,2.97505 4.38193,-0.024 4.35792,-0.0103 h 0.53187 l 3.79173,-0.0172 0.28481,-0.003 3.29075,-0.0103 1.84267,-0.007 1.90788,-0.0103 3.46231,0.0309 h 0.22305 l 4.57753,0.0309 4.76282,-0.003 4.98244,0.0274 1.71571,-0.0137 1.85641,0.0377 0.82354,0.0103 -2.51181,2.48436 -2.752,1.57159 -2.8275,0.92992 -5.83687,0.92649 -7.37414,1.79807 -7.93347,3.12946 -2.22014,1.05345 -2.31278,3.5584 -3.34908,5.86774 -5.51774,5.2398 v 0.44608 l 0.99855,3.53781 0.39461,0.50442 26.41173,-4.64616 23.69746,-4.19321 14.91643,-2.65936 7.4668,-1.33825 11.84873,-2.12406 3.28388,-0.5902 3.76084,-0.80982 3.78487,-0.67943 5.29127,-0.95393 -0.0103,-0.37403 -0.0824,-2.91328 0.0515,-2.98192 0.0686,-2.99907 0.1201,-2.94417 0.10637,-2.95103 0.0446,-2.99907 0.11324,-2.9476 0.0309,-2.85838 0.0172,-2.93387 0.0721,-2.96476 0.40148,-6.24177 0.10637,-4.80057 -3.87408,-0.34658 0.41863,-3.9084 0.36373,-1.10835 3.88095,4.05938 4.52606,2.08974 0.14069,-0.44608 0.0858,-0.27109 3.59271,-11.32372 4.5741,-14.41544 3.7231,-11.70461 2.37112,-7.46679 -9.04525,0.0652 -15.24585,0.0995 -3.83291,0.0446 -7.02071,0.0995 -3.46917,0.13725 -0.003,1.29708 0.0103,1.65052 0.0721,2.36769 0.14755,4.51919 -4.02507,-0.0515 -9.89624,-0.16471 -4.22066,-0.0515 -2.10347,-0.0309 -2.3471,-0.0378 -16.08998,-0.0789", "BT":"m 231.44744,210.68986 -0.39461,-0.50442 -0.99855,-3.53781 v -0.44608 l 5.51774,-5.2398 3.34908,-5.86774 2.31278,-3.5584 2.22014,-1.05345 7.93347,-3.12946 7.37414,-1.79807 5.83687,-0.92649 2.8275,-0.92992 2.752,-1.57159 2.51181,-2.48436 -0.82354,-0.0103 -1.85641,-0.0377 -1.71571,0.0137 -4.98244,-0.0274 -4.76282,0.003 -4.57753,-0.0309 h -0.22305 l -3.46231,-0.0309 -1.90788,0.0103 -1.84267,0.007 -3.29075,0.0103 -0.28481,0.003 -3.79173,0.0172 h -0.53187 l -4.35792,0.0103 -4.38193,0.024 -0.0103,-2.97505 -0.003,-3.16378 -0.0275,-3.24614 4.42311,0.0309 -0.0583,-3.253 -0.0343,-3.35937 8.59573,-0.0412 -0.0275,-3.13633 0.0206,-5.91578 -0.79953,-15.44487 -5.26724,-0.0103 -0.29854,0.007 -0.54559,0.007 -4.64616,0.0721 -6.04275,-0.0789 -2.77603,0.024 -5.20891,0.26422 0.0618,0.98483 -11.40607,0.46324 -4.46429,0.14412 0.007,2.72456 -3.9187,-0.16471 -3.69222,-0.12697 -3.69908,-0.13725 -3.70251,-0.12697 -3.74026,-0.16814 -1.47895,-0.0618 -0.0309,2.47063 0.0137,1.18041 -0.0206,2.72799 -0.003,2.30592 0.003,0.4152 0.175,2.78976 -6.88688,-0.007 -3.51379,-0.0103 -1.8667,-0.0137 -2.62161,-0.0137 -4.14174,-0.0343 -4.30644,-0.007 -8.07759,0.73089 -13.04973,3.4383 -4.60842,-0.98482 -9.40555,-2.42602 0.1201,2.49465 0.0137,0.54216 0.0172,3.08486 -0.0103,1.89758 0.0137,2.98191 0.0103,2.36426 -0.0172,6.34815 0.0137,1.34855 0.0343,4.85891 -10.57567,-1.3863 0.0103,6.02902 -5.85059,0.003 0.003,13.92818 2.60446,-0.007 2.75887,0.0652 0.048,-1.64366 8.62318,1.54414 2.40544,-1.66767 -0.0103,2.1618 0.0789,4.44027 -5.80255,-0.0206 h -1.32111 l -1.40688,-0.003 -31.524559,-0.0583 -0.06177,15.68507 3.578983,0.0927 3.503491,0.0171 0.05147,4.74567 -0.164708,3.94958 v 6.32756 l 31.627503,-5.6001 1.44806,-0.25392 30.55346,-5.38392 0.0583,0.6005 0.13039,12.74091 0.0172,1.27649 0.20246,15.79487 23.96511,-0.0721 0.21961,6.6261 11.2448,-0.0686 -0.0892,0.44952 -2.06229,7.88886 -0.29853,10.14674 8.1119,-0.0412 5.04419,0.024 -0.0789,-2.74171 -2.22357,-5.23637 5.16775,0.0103 -0.29168,-9.92713 -0.0343,-0.6554 32.66723,-0.17501 0.0309,1.05345 0.18187,5.21235 16.45371,-0.0275 5.14714,0.0172 34.10156,0.0755 5.74766,0.0172 0.82698,0.003 2.79318,0.0103 -0.0755,-4.53293 -0.0892,-5.32901 -0.44952,-27.57498 4.23096,0.0274 -0.0274,-3.45545 -0.007,-3.39368 -0.0309,-2.83436 -0.0172,-2.82064 h -0.36373 l 0.0686,-3.43486 0.0652,-2.81378 -0.007,-3.18779 -0.0172,-3.03682 0.0378,-2.65936 0.003,-0.93678 0.0103,-1.72944 -0.0137,-1.8015 -7.4668,1.33825 -14.91643,2.65936 -23.69746,4.19321 -26.41173,4.64616", "T":"m 304.23839,229.95734 -4.23096,-0.0274 0.44952,27.57498 0.0892,5.32901 0.0755,4.53293 0.20589,12.61737 0.0343,1.96621 0.007,0.39804 0.38776,23.19991 0.33284,20.13907 0.0721,4.11771 35.481,0.0858 -9.90997,-21.65233 1.08776,-2.20641 0.55589,-1.13923 22.92539,-0.003 14.42574,-0.0412 16.1037,0.22647 8.22514,-0.16471 7.20601,0.0206 0.88531,0.003 -0.15098,-12.87473 16.10713,0.0515 14.59045,-0.22647 -0.0686,-2.84809 -0.0206,-1.7912 0.0206,-1.49611 0.16814,-1.15639 0.18873,-1.01571 0.22647,-1.04658 0.27452,-0.86815 0.29853,-0.77551 0.34657,-0.82011 0.41521,-0.88874 0.75834,-1.35541 0.88531,-1.22159 0.71717,-0.88531 0.84413,-1.01227 0.59021,-0.53874 0.82011,-0.74805 1.28679,-1.11522 2.42259,-1.77062 6.85257,-4.39223 0.0343,0.29167 0.0583,0.50786 0.23333,5.26724 10.26341,0.0549 -0.0926,-3.08829 9.51879,0.007 -1.31423,-3.22897 -1.6368,-3.76429 -1.7363,-5.06822 0.63481,-0.41177 8.53054,0.0549 0.91619,0.0206 0.7309,-1.67797 0.024,-0.15098 0.33285,-0.57648 0.0618,-0.22648 0.0412,-0.22647 0.0309,-0.22648 0.0137,-0.22647 v -0.22991 l -0.0172,-0.22647 -0.0309,-0.22647 -0.0446,-0.22648 -0.0618,-0.22304 -0.0721,-0.22305 -0.0892,-0.21618 -0.10638,-0.21274 -0.11667,-0.20932 -0.2299,-0.34658 -0.42207,-0.55246 -0.1098,-0.14412 -0.10295,-0.21275 -0.18186,-0.30196 -1.32453,-2.19955 -0.45639,-2.30592 -0.15441,-2.30592 -0.003,-0.0618 -0.21961,-2.95103 -0.0755,-1.026 -0.0309,-0.54216 0.0824,-0.33971 -1.30395,-8.82564 -1.44806,-2.2373 -2.97505,-2.92014 -6.21775,-3.7334 -2.61132,-1.91131 -0.15442,-0.86815 -3.89124,-2.38485 -2.3368,-1.05688 -5.33588,-3.37996 -2.91328,-1.61277 -1.38287,-1.63679 -0.90247,-2.72456 -1.60934,-0.4152 -1.69856,-1.71572 -4.64615,-1.22845 -4.76969,-1.87699 -0.81325,-0.67599 -1.14953,-3.31133 0.0515,-5.2947 -2.42602,-2.48779 -0.36373,-0.93335 -2.42259,-0.13382 -8.15995,1.73973 -1.95934,-0.0412 -3.80203,-0.69658 -2.86181,-0.52844 -2.08631,-1.11178 -2.40544,-2.75887 -0.0995,-0.11667 -0.80295,-3.34221 -0.26765,-1.22845 -0.0721,-0.14756 -0.0103,-0.15098 -0.0755,-0.19902 0.024,-0.1304 -0.0686,-0.28137 -0.32255,-0.74119 -0.32942,-0.64168 -0.39461,-0.3706 -0.37746,-0.32941 -0.0789,0.1098 -0.25735,-0.20931 -0.0926,-0.0618 -0.0446,-0.0823 0.0583,-0.0995 -0.79952,-0.47353 -1.59218,-0.59707 -1.51326,-0.38089 -2.11377,-0.40148 -3.95644,-1.46179 -1.0706,-1.17012 -1.15983,-3.14662 -0.98482,-4.52949 -0.5353,-3.29417 -0.69658,-1.45836 -2.43975,-1.26277 -2.53239,-0.0652 -6.0805,2.88926 -9.78644,3.99762 -3.27358,0.1201 -2.21671,-0.35687 -1.79807,-1.33483 -3.74712,-4.67017 -8.72956,-5.23294 -4.52606,-2.08974 -3.88095,-4.05938 -0.36373,1.10835 -0.41863,3.9084 3.87408,0.34658 -0.10637,4.80057 -0.40148,6.24177 -0.0721,2.96476 -0.0172,2.93387 -0.0309,2.85838 -0.11324,2.9476 -0.0446,2.99907 -0.10637,2.95103 -0.1201,2.94417 -0.0686,2.99907 -0.0515,2.98192 0.0824,2.91328 0.0103,0.37403 -5.29127,0.95393 -3.78487,0.67943 -3.76084,0.80982 -3.28388,0.5902 -11.84873,2.12406 0.0137,1.8015 -0.0103,1.72944 -0.003,0.93678 -0.0378,2.65936 0.0172,3.03682 0.007,3.18779 -0.0652,2.81378 -0.0686,3.43486 h 0.36373 l 0.0172,2.82064 0.0309,2.83436 0.007,3.39368 0.0274,3.45545 m 84.23133,62.4246 2.03141,0.003 0.0206,2.48436 -2.07945,-0.003 0.0274,-2.48435", "S":"m 342.08364,140.53082 -3.59271,11.32372 -0.0858,0.27109 -0.14069,0.44608 8.72956,5.23294 3.74712,4.67017 1.79807,1.33483 2.21671,0.35687 3.27358,-0.1201 9.78644,-3.99762 6.0805,-2.88926 2.53239,0.0652 2.43975,1.26277 0.69658,1.45836 0.5353,3.29417 0.98482,4.52949 1.15983,3.14662 1.0706,1.17012 3.95644,1.46179 2.11377,0.40148 1.51326,0.38089 1.59218,0.59707 0.79952,0.47353 -0.0583,0.0995 0.0446,0.0823 0.0926,0.0618 0.25735,0.20931 0.0789,-0.1098 0.37746,0.32941 0.39461,0.3706 0.32942,0.64168 0.32255,0.74119 0.0686,0.28137 -0.024,0.1304 0.0755,0.19902 0.0103,0.15098 0.0721,0.14756 0.26765,1.22845 0.80295,3.34221 0.0995,0.11667 2.40544,2.75887 2.08631,1.11178 2.86181,0.52844 3.80203,0.69658 1.95934,0.0412 8.15995,-1.73973 2.42259,0.13382 0.36373,0.93335 2.42602,2.48779 -0.0515,5.2947 1.14953,3.31133 0.81325,0.67599 4.76969,1.87699 4.64615,1.22845 1.69856,1.71572 1.60934,0.4152 0.0789,-0.0103 16.81744,0.0274 -0.0515,-0.76864 0.007,-4.74567 -0.14069,-15.05026 -0.007,-0.24706 v -0.11324 l 33.40155,0.65541 0.97109,0.0172 21.7141,0.43579 0.13039,-6.53002 30.36817,-0.20588 0.56275,-0.003 -0.0549,-4.4643 v -1.90101 l -0.60736,-19.08562 -30.88288,0.15442 0.30196,13.01198 -15.78115,0.57992 -0.0721,-4.75597 -5.33587,-0.10294 v -5.75794 l -0.8407,-0.007 0.43236,-25.78377 -1.55787,-12.81296 -2.31965,-5.49029 -1.6917,-2.82407 -12.25021,-19.291502 -14.8375,-24.91562 -40.56638,0.06177 -3.68879,0.106374 -0.0343,-2.861813 0.024,-3.146623 0.30196,-18.759633 -2.27847,0.02402 -6.75648,0.06177 -3.08486,0.03431 -0.82011,-0.0069 -16.54636,0.130394 -3.1878,0.05833 -57.78873,0.01029 -26.64163,0.03088 h -6.69815 l -18.74934,0.04118 -0.39805,0.0034 -1.05345,0.0034 -17.41794,-24.912189 -0.99855,-0.0034 -25.8421,-0.06177 -6.69129,-0.01373 0.7755,1.351984 2.63534,4.9893 3.87065,6.214322 7.14081,12.548743 8.59917,-0.03775 5.80255,-0.01716 3.67163,-0.02059 -0.024,5.685881 v 0.734327 l -0.0206,3.318193 -0.0515,5.284404 0.0206,3.695651 -0.007,6.180007 0.0309,6.022162 3.86723,-0.370595 3.45202,0.0069 3.53437,0.03431 3.62359,0.03088 -0.0412,5.541761 0.007,6.11481 -0.0721,7.621208 -3.40741,-0.05147 2.27504,3.994185 3.18436,5.586369 2.07602,3.3628 3.03338,5.29813 2.41916,4.02507 2.22357,3.95644 16.08998,0.0789 2.3471,0.0378 2.10347,0.0309 4.22066,0.0515 9.89624,0.16471 4.02507,0.0515 -0.14755,-4.51919 -0.0721,-2.36769 -0.0103,-1.65052 0.003,-1.29708 3.46917,-0.13725 7.02071,-0.0995 3.83291,-0.0446 15.24585,-0.0995 9.04525,-0.0652 -2.37112,7.46679 -3.7231,11.70461 -4.5741,14.41544 m 70.26884,-50.29448 31.85055,-0.236769 0.6005,24.493559 0.17157,6.28981 0.19216,9.13104 -32.81478,0.0377 V 90.23634"};var i={};for(var s in r){i={};if(this.options.stateSpecificStyles[s]){e.extend(i,t,this.options.stateSpecificStyles[s])}else{i=t}this.stateShapes[s]=n.path(r[s]).attr(i);this.topShape=this.stateShapes[s];this.stateHitAreas[s]=n.path(r[s]).attr({fill:"#000","stroke-width":0,opacity:0,cursor:"pointer"});this.stateHitAreas[s].node.dataState=s}this._onClickProxy=e.proxy(this,"_onClick");this._onMouseOverProxy=e.proxy(this,"_onMouseOver"),this._onMouseOutProxy=e.proxy(this,"_onMouseOut");for(var s in this.stateHitAreas){this.stateHitAreas[s].toFront();e(this.stateHitAreas[s].node).bind("mouseout",this._onMouseOutProxy);e(this.stateHitAreas[s].node).bind("click",this._onClickProxy);e(this.stateHitAreas[s].node).bind("mouseover",this._onMouseOverProxy)}},_initCreateLabels:function(){var t=this.paper;var n=[];var r=860;var i=220;var s=this.options.labelWidth;var o=this.options.labelHeight;var u=this.options.labelGap;var a=this.options.labelRadius;var f=s/this.scale;var l=o/this.scale;var c=(s+u)/this.scale;var h=(o+u)/this.scale*.5;var p=a/this.scale;var d=this.options.labelBackingStyles;var v=this.options.labelTextStyles;var m={};for(var g=0,y,b,w;g<n.length;++g){w=n[g];y=(g+1)%2*c+r;b=g*h+i,m={};if(this.options.stateSpecificLabelBackingStyles[w]){e.extend(m,d,this.options.stateSpecificLabelBackingStyles[w])}else{m=d}this.labelShapes[w]=t.rect(y,b,f,l,p).attr(m);m={};if(this.options.stateSpecificLabelTextStyles[w]){e.extend(m,v,this.options.stateSpecificLabelTextStyles[w])}else{e.extend(m,v)}if(m["font-size"]){m["font-size"]=parseInt(m["font-size"])/this.scale+"px"}this.labelTexts[w]=t.text(y+f/2,b+l/2,w).attr(m);this.labelHitAreas[w]=t.rect(y,b,f,l,p).attr({fill:"#000","stroke-width":0,opacity:0,cursor:"pointer"});this.labelHitAreas[w].node.dataState=w}for(var w in this.labelHitAreas){this.labelHitAreas[w].toFront();e(this.labelHitAreas[w].node).bind("mouseout",this._onMouseOutProxy);e(this.labelHitAreas[w].node).bind("click",this._onClickProxy);e(this.labelHitAreas[w].node).bind("mouseover",this._onMouseOverProxy)}},_getStateFromEvent:function(e){var t=e.target&&e.target.dataState||e.dataState;return this._getState(t)},_getState:function(e){var t=this.stateShapes[e];var n=this.stateHitAreas[e];var r=this.labelShapes[e];var i=this.labelTexts[e];var s=this.labelHitAreas[e];return{shape:t,hitArea:n,name:e,labelBacking:r,labelText:i,labelHitArea:s}},_onMouseOut:function(e){var t=this._getStateFromEvent(e);if(!t.hitArea){return}return!this._triggerEvent("mouseout",e,t)},_defaultMouseOutAction:function(t){var n={};if(this.options.stateSpecificStyles[t.name]){e.extend(n,this.options.stateStyles,this.options.stateSpecificStyles[t.name])}else{n=this.options.stateStyles}t.shape.animate(n,this.options.stateHoverAnimation);if(t.labelBacking){var n={};if(this.options.stateSpecificLabelBackingStyles[t.name]){e.extend(n,this.options.labelBackingStyles,this.options.stateSpecificLabelBackingStyles[t.name])}else{n=this.options.labelBackingStyles}t.labelBacking.animate(n,this.options.stateHoverAnimation)}},_onClick:function(e){var t=this._getStateFromEvent(e);if(!t.hitArea){return}return!this._triggerEvent("click",e,t)},_onMouseOver:function(e){var t=this._getStateFromEvent(e);if(!t.hitArea){return}return!this._triggerEvent("mouseover",e,t)},_defaultMouseOverAction:function(t){this.bringShapeToFront(t.shape);this.paper.safari();var n={};if(this.options.stateSpecificHoverStyles[t.name]){e.extend(n,this.options.stateHoverStyles,this.options.stateSpecificHoverStyles[t.name])}else{n=this.options.stateHoverStyles}t.shape.animate(n,this.options.stateHoverAnimation);if(t.labelBacking){var n={};if(this.options.stateSpecificLabelBackingHoverStyles[t.name]){e.extend(n,this.options.labelBackingHoverStyles,this.options.stateSpecificLabelBackingHoverStyles[t.name])}else{n=this.options.labelBackingHoverStyles}t.labelBacking.animate(n,this.options.stateHoverAnimation)}},_triggerEvent:function(t,n,r){var i=r.name;var s=false;var o=e.Event("usmap"+t+i);o.originalEvent=n;if(this.options[t+"State"][i]){s=this.options[t+"State"][i](o,r)===false}if(o.isPropagationStopped()){this.element.trigger(o,[r]);s=s||o.isDefaultPrevented()}if(!o.isPropagationStopped()){var u=e.Event("usmap"+t);u.originalEvent=n;if(this.options[t]){s=this.options[t](u,r)===false||s}if(!u.isPropagationStopped()){this.element.trigger(u,[r]);s=s||u.isDefaultPrevented()}}if(!s){switch(t){case"mouseover":this._defaultMouseOverAction(r);break;case"mouseout":this._defaultMouseOutAction(r);break}}return!s},trigger:function(e,t,n){t=t.replace("usmap","");e=e.toUpperCase();var r=this._getState(e);this._triggerEvent(t,n,r)},bringShapeToFront:function(e){if(this.topShape){e.insertAfter(this.topShape)}this.topShape=e}};var c=[];s(e,"usmap",l,c)})(jQuery,document,window,Raphael)
+
+
+campaignTrail_temp.cyoa = true;
+
+// pk -> index lookup for questions
+let _questionIdxByPk = null;
+
+function _rebuildQuestionIdxMap() {
+  _questionIdxByPk = new Map();
+  const arr = campaignTrail_temp.questions_json;
+  for (let i = 0; i < arr.length; i++) {
+    _questionIdxByPk.set(Number(arr[i].pk), i);
+  }
+}
+
+// returns the true array index (>= 0) or -1 if not found
+function getQuestionIndexFromPk(pk) {
+  const n = Number(pk);
+  if (!_questionIdxByPk) _rebuildQuestionIdxMap();
+
+  let idx = _questionIdxByPk.get(n);
+  // if map is stale, rebuild once
+  if (idx == null || campaignTrail_temp.questions_json[idx]?.pk !== n) {
+    _rebuildQuestionIdxMap();
+    idx = _questionIdxByPk.get(n);
+  }
+  return idx ?? -1;
+}
+
+// index to assign into question_number before nextQuestion()
+function getJumpIndexFromPk(pk) {
+  const idx = getQuestionIndexFromPk(pk);
+  return idx >= 0 ? idx - 1 : -1;
+}
+
+// for backwards compatibility
+function getQuestionNumberFromPk(pk) {
+  return getJumpIndexFromPk(pk);
+}
+
+function questionSwapper(pk1, pk2) {
+    const questionData = campaignTrail_temp.questions_json;
+    
+    // find indices of the questions
+    const index1 = getQuestionIndexFromPk(pk1);
+    const index2 = getQuestionIndexFromPk(pk2);
+    
+    // validate both questions exist
+    if (index1 === -1 || index2 === -1) {
+        console.warn(`questionSwapper: Could not find question(s) with pk ${pk1} and/or ${pk2}`);
+        return false;
+    }
+    
+    // swap the entire question objects
+    [questionData[index1], questionData[index2]] = [questionData[index2], questionData[index1]];
+    
+    // rebuild the index map since positions changed
+    _rebuildQuestionIdxMap();
+    
+    return true;
+}
+
+function answerSwapper(pk1, pk2, takeEffects = true) {
+    const answerData = campaignTrail_temp.answers_json;
+
+   // find the indices of the objects with the specified PKs
+    const index1 = answerData.findIndex(item => Number(item.pk) === Number(pk1));
+    const index2 = answerData.findIndex(item => Number(item.pk) === Number(pk2));
+
+    // check if objects with those PKs exist
+    if (index1 === -1 || index2 === -1) return;
+
+    // swap the question assignment
+    const tempQuestion = answerData[index1].fields.question;
+    answerData[index1].fields.question = answerData[index2].fields.question;
+    answerData[index2].fields.question = tempQuestion;
+
+    // if takeEffects is true, answers swap effects also
+    if (takeEffects) {
+        const otherJsons = [
+            campaignTrail_temp.answer_score_global_json,
+            campaignTrail_temp.answer_score_issue_json,
+            campaignTrail_temp.answer_score_state_json,
+            campaignTrail_temp.answer_feedback_json
+        ];
+
+        otherJsons.forEach(jsonData => {
+            if (!jsonData) return;
+            jsonData.forEach(item => {
+                const itemAns = Number(item.fields.answer);
+                if (itemAns === Number(pk1)) {
+                    item.fields.answer = pk2;
+                } else if (itemAns === Number(pk2)) {
+                    item.fields.answer = pk1;
+                }
+            });
+        });
+    }
+}
+cyoAdventure = function (a) {
+    ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length-1];
+    // question swap CYOA here
+    if (ans == 14685) {
+        questionSwapper(14692, 14480);
+    }
+
+
+    // Branching logic
+    if (ans == 14488) {
+        campaignTrail_temp.question_number = getQuestionNumberFromPk(14645);
+    }
+    else {
+        return false;
+    }
+}
+
+campaignTrail_temp.questions_json = [
+    {
+        "model": "campaign_trail.question",
+        "pk": 14474,
+        "fields": {
+            "priority": 0,
+            "description": "At the after party of the Lil' Sebastion memorial event you set up, something odd happens. Two scouts looking for potential candidates in the next City Council race approach you, pulling you aside to your office and tell you that they think you would be a great candidate. There's just one caveat, though. They want to know if there are any scandals that could really sink you if discovered. Do you tell them about you and Ben, or will you lie about a clean slate?",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14641,
+        "fields": {
+            "description": "Your main opponent in this election is going to be Bobby Newport, the heir to the Sweetums Fortune and just an all around goofball. To what extent do you want to attack Bobby?"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14475,
+        "fields": {
+            "priority": 0,
+            "description": "You've written a book. A book all about Pawnee. It's great, and it'd be even greater if you could get it apart of Joan Callamezo's book club. So obviously you go on Pawnee Today, right? well, a slight issue has come up, and that is that <i>someone</i> has revealed that there is an innacuracy in the book. You've got an interview on live television in a few hours Leslie, and you don't want Joan to break out the Gotcha Dancers. What's the course of action?",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14476,
+        "fields": {
+            "priority": 0,
+            "description": "Well uh, that was quick. Your relationship with Ben got out after you admitted your wrongdoing to Chris, the City Manager. Your trial is now underway. Your opening statement, Leslie?",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14477,
+        "fields": {
+            "priority": 0,
+            "description": "Despite your best efforts, the scandal was a major hit to the campaign. Your polling took a massive hit and you professional advisors tell you they can't work on the campaign any longer.",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14478,
+        "fields": {
+            "priority": 0,
+            "description": "Now that the campaign is back in motion, it's time for some good old fashioned rallies. But, one small issue, this first rally in what was supposed to be a basketball court (which is a hockey rink now???) isn't going so great. The stage and banner got all messed up, and now Tom didn't have enough money to buy a full red carpet, so you and your team were forced to slide across the ice for a considerable amount of time to get to the stage. You're finally on the stage, what do you say?",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14479,
+        "fields": {
+            "priority": 0,
+            "description": "You recently got to meet Bobby Newport, which was... something. He's refusing to debate you and because of this, you and Ben are having a bit of a disagreement about the message of a campaign ad, but it's so much more than that. It's about the soul of your campaign, and you don't want to go negative, while Ben wants to attack Bobby. Will you give in?",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14480,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14481,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14482,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14483,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14484,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14485,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14486,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14596,
+        "fields": {
+            "priority": 0,
+            "description": "put description here",
+            "likelihood": 1
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14645,
+        "fields": {
+            "description": "Well shucks. Looks like you won't be running for City Council this cycle!"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14692,
+        "fields": {
+            "description": "Because of the ad you ran, Bobby requested to meet up with you, and it's just going splendid for you. Bobby is clearly ticked off by the ad, and now he's just begging for you to stop running in the election."
+        }
+    }
+]
+
+campaignTrail_temp.answers_json = [
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14487,
+        "fields": {
+            "question": 14474,
+            "description": "Nope. There's no scandal."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14488,
+        "fields": {
+            "question": 14474,
+            "description": "There's just one. I'm kind of having a romantic relationship with my boss, Ben Wyatt, and there's kind of a rule against that. I'm sorry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14491,
+        "fields": {
+            "question": 14475,
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14492,
+        "fields": {
+            "question": 14475,
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14493,
+        "fields": {
+            "question": 14475,
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14494,
+        "fields": {
+            "question": 14477,
+            "description": "I'm suspended from work, my campaign is over. My dream is dead, Ben!"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14496,
+        "fields": {
+            "question": 14476,
+            "description": "I freely admit to the relationship, and I will not be fighting the charges that we violated Chris' rule. But we did nothing else wrong or unethical."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14593,
+        "fields": {
+            "question": 14478,
+            "description": "Sorry, my cards got out of order when I... dropped them. Together we can defeat... obese children? I'm sorry, this is just a disaster, this is the worst political event ever in history!"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14594,
+        "fields": {
+            "question": 14478,
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14595,
+        "fields": {
+            "question": 14478,
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14642,
+        "fields": {
+            "question": 14641,
+            "description": "We can't really take the fight to Bobby, yet. Let's just hang back and build up support positively before we make any bold attacks or claims."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14643,
+        "fields": {
+            "question": 14641,
+            "description": "We've gotta take the fight to Bobby, and not just Bobby. Brandi Maxxxx is just plain weird, Fester Trim is a lunatic, and I'm sure Manrico Della Rosa is a nice person, but he doesn't have any vision for Pawnee past animals."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14644,
+        "fields": {
+            "question": 14641,
+            "description": "We can bring up Bobby and his inexperience every once in awhile, but let's not be too aggressive with it. And I don't even want to mention <b><I>Brandi</I></b>... shes just plain weird."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14646,
+        "fields": {
+            "question": 14645,
+            "description": "Is this for realsies? "
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14685,
+        "fields": {
+            "question": 14479,
+            "description": "Why don't we split up into two groups, make ads, and compare them? That seems like a fair and fun way to resolve this."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14686,
+        "fields": {
+            "question": 14479,
+            "description": "Fine, we can go negative, Ben. Who knows, maybe this will actually work?"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14687,
+        "fields": {
+            "question": 14479,
+            "description": "I'm not capitulating here, Ben. I will <b>not</b> go negative. Ever."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14693,
+        "fields": {
+            "question": 14692,
+            "description": "I'm not going anywhere, and we <b>are</b> going to debate soon, so I need to warn you, I know my stuff, so you should toughen up."
+        }
+    }
+]
+
+campaignTrail_temp.states_json = [
+    {
+        "model": "campaign_trail.state",
+        "pk": 14597,
+        "fields": {
+            "name": "Ramsett",
+            "abbr": "R",
+            "electoral_votes": 1,
+            "popular_votes": 8254,
+            "poll_closing_time": 120,
+            "winner_take_all_flg": 1,
+            "election": 13
+        },
+        "d": "m 275.68202,116.80934 -2.22357,-3.95644 -8.06386,2.19269 -3.91869,0.048 -3.92213,0.0137 -3.94271,0.048 -3.92556,0.003 0.0721,6.10795 0.003,2.48436 -4.30988,-1.60934 -4.33389,-1.6265 -5.1094,-1.87013 -5.59667,-2.01425 -3.05054,4.82802 0.80295,2.23729 6.63982,1.25591 7.06875,4.76282 0.10294,9.38497 0.79953,15.44487 -0.0206,5.91578 0.0275,3.13633 -8.59573,0.0412 0.0343,3.35937 0.0583,3.253 -4.42311,-0.0309 0.0275,3.24614 0.003,3.16378 0.0103,2.97505 4.38193,-0.024 4.35792,-0.0103 h 0.53187 l 3.79173,-0.0172 0.28481,-0.003 3.29075,-0.0103 1.84267,-0.007 1.90788,-0.0103 3.46231,0.0309 h 0.22305 l 4.57753,0.0309 4.76282,-0.003 4.98244,0.0274 1.71571,-0.0137 1.85641,0.0377 0.82354,0.0103 -2.51181,2.48436 -2.752,1.57159 -2.8275,0.92992 -5.83687,0.92649 -7.37414,1.79807 -7.93347,3.12946 -2.22014,1.05345 -2.31278,3.5584 -3.34908,5.86774 -5.51774,5.2398 v 0.44608 l 0.99855,3.53781 0.39461,0.50442 26.41173,-4.64616 23.69746,-4.19321 14.91643,-2.65936 7.4668,-1.33825 11.84873,-2.12406 3.28388,-0.5902 3.76084,-0.80982 3.78487,-0.67943 5.29127,-0.95393 -0.0103,-0.37403 -0.0824,-2.91328 0.0515,-2.98192 0.0686,-2.99907 0.1201,-2.94417 0.10637,-2.95103 0.0446,-2.99907 0.11324,-2.9476 0.0309,-2.85838 0.0172,-2.93387 0.0721,-2.96476 0.40148,-6.24177 0.10637,-4.80057 -3.87408,-0.34658 0.41863,-3.9084 0.36373,-1.10835 3.88095,4.05938 4.52606,2.08974 0.14069,-0.44608 0.0858,-0.27109 3.59271,-11.32372 4.5741,-14.41544 3.7231,-11.70461 2.37112,-7.46679 -9.04525,0.0652 -15.24585,0.0995 -3.83291,0.0446 -7.02071,0.0995 -3.46917,0.13725 -0.003,1.29708 0.0103,1.65052 0.0721,2.36769 0.14755,4.51919 -4.02507,-0.0515 -9.89624,-0.16471 -4.22066,-0.0515 -2.10347,-0.0309 -2.3471,-0.0378 -16.08998,-0.0789"
+    },
+    {
+        "model": "campaign_trail.state",
+        "pk": 14608,
+        "fields": {
+            "name": "Beachview Terrace",
+            "abbr": "BT",
+            "electoral_votes": 1,
+            "popular_votes": 2315,
+            "poll_closing_time": 120,
+            "winner_take_all_flg": 1,
+            "election": 13
+        },
+        "d": "m 231.44744,210.68986 -0.39461,-0.50442 -0.99855,-3.53781 v -0.44608 l 5.51774,-5.2398 3.34908,-5.86774 2.31278,-3.5584 2.22014,-1.05345 7.93347,-3.12946 7.37414,-1.79807 5.83687,-0.92649 2.8275,-0.92992 2.752,-1.57159 2.51181,-2.48436 -0.82354,-0.0103 -1.85641,-0.0377 -1.71571,0.0137 -4.98244,-0.0274 -4.76282,0.003 -4.57753,-0.0309 h -0.22305 l -3.46231,-0.0309 -1.90788,0.0103 -1.84267,0.007 -3.29075,0.0103 -0.28481,0.003 -3.79173,0.0172 h -0.53187 l -4.35792,0.0103 -4.38193,0.024 -0.0103,-2.97505 -0.003,-3.16378 -0.0275,-3.24614 4.42311,0.0309 -0.0583,-3.253 -0.0343,-3.35937 8.59573,-0.0412 -0.0275,-3.13633 0.0206,-5.91578 -0.79953,-15.44487 -5.26724,-0.0103 -0.29854,0.007 -0.54559,0.007 -4.64616,0.0721 -6.04275,-0.0789 -2.77603,0.024 -5.20891,0.26422 0.0618,0.98483 -11.40607,0.46324 -4.46429,0.14412 0.007,2.72456 -3.9187,-0.16471 -3.69222,-0.12697 -3.69908,-0.13725 -3.70251,-0.12697 -3.74026,-0.16814 -1.47895,-0.0618 -0.0309,2.47063 0.0137,1.18041 -0.0206,2.72799 -0.003,2.30592 0.003,0.4152 0.175,2.78976 -6.88688,-0.007 -3.51379,-0.0103 -1.8667,-0.0137 -2.62161,-0.0137 -4.14174,-0.0343 -4.30644,-0.007 -8.07759,0.73089 -13.04973,3.4383 -4.60842,-0.98482 -9.40555,-2.42602 0.1201,2.49465 0.0137,0.54216 0.0172,3.08486 -0.0103,1.89758 0.0137,2.98191 0.0103,2.36426 -0.0172,6.34815 0.0137,1.34855 0.0343,4.85891 -10.57567,-1.3863 0.0103,6.02902 -5.85059,0.003 0.003,13.92818 2.60446,-0.007 2.75887,0.0652 0.048,-1.64366 8.62318,1.54414 2.40544,-1.66767 -0.0103,2.1618 0.0789,4.44027 -5.80255,-0.0206 h -1.32111 l -1.40688,-0.003 -31.524559,-0.0583 -0.06177,15.68507 3.578983,0.0927 3.503491,0.0171 0.05147,4.74567 -0.164708,3.94958 v 6.32756 l 31.627503,-5.6001 1.44806,-0.25392 30.55346,-5.38392 0.0583,0.6005 0.13039,12.74091 0.0172,1.27649 0.20246,15.79487 23.96511,-0.0721 0.21961,6.6261 11.2448,-0.0686 -0.0892,0.44952 -2.06229,7.88886 -0.29853,10.14674 8.1119,-0.0412 5.04419,0.024 -0.0789,-2.74171 -2.22357,-5.23637 5.16775,0.0103 -0.29168,-9.92713 -0.0343,-0.6554 32.66723,-0.17501 0.0309,1.05345 0.18187,5.21235 16.45371,-0.0275 5.14714,0.0172 34.10156,0.0755 5.74766,0.0172 0.82698,0.003 2.79318,0.0103 -0.0755,-4.53293 -0.0892,-5.32901 -0.44952,-27.57498 4.23096,0.0274 -0.0274,-3.45545 -0.007,-3.39368 -0.0309,-2.83436 -0.0172,-2.82064 h -0.36373 l 0.0686,-3.43486 0.0652,-2.81378 -0.007,-3.18779 -0.0172,-3.03682 0.0378,-2.65936 0.003,-0.93678 0.0103,-1.72944 -0.0137,-1.8015 -7.4668,1.33825 -14.91643,2.65936 -23.69746,4.19321 -26.41173,4.64616"
+    },
+    {
+        "model": "campaign_trail.state",
+        "pk": 14619,
+        "fields": {
+            "name": "Turnbill",
+            "abbr": "T",
+            "electoral_votes": 1,
+            "popular_votes": 4566,
+            "poll_closing_time": 120,
+            "winner_take_all_flg": 1,
+            "election": 13
+        },
+        "d": "m 304.23839,229.95734 -4.23096,-0.0274 0.44952,27.57498 0.0892,5.32901 0.0755,4.53293 0.20589,12.61737 0.0343,1.96621 0.007,0.39804 0.38776,23.19991 0.33284,20.13907 0.0721,4.11771 35.481,0.0858 -9.90997,-21.65233 1.08776,-2.20641 0.55589,-1.13923 22.92539,-0.003 14.42574,-0.0412 16.1037,0.22647 8.22514,-0.16471 7.20601,0.0206 0.88531,0.003 -0.15098,-12.87473 16.10713,0.0515 14.59045,-0.22647 -0.0686,-2.84809 -0.0206,-1.7912 0.0206,-1.49611 0.16814,-1.15639 0.18873,-1.01571 0.22647,-1.04658 0.27452,-0.86815 0.29853,-0.77551 0.34657,-0.82011 0.41521,-0.88874 0.75834,-1.35541 0.88531,-1.22159 0.71717,-0.88531 0.84413,-1.01227 0.59021,-0.53874 0.82011,-0.74805 1.28679,-1.11522 2.42259,-1.77062 6.85257,-4.39223 0.0343,0.29167 0.0583,0.50786 0.23333,5.26724 10.26341,0.0549 -0.0926,-3.08829 9.51879,0.007 -1.31423,-3.22897 -1.6368,-3.76429 -1.7363,-5.06822 0.63481,-0.41177 8.53054,0.0549 0.91619,0.0206 0.7309,-1.67797 0.024,-0.15098 0.33285,-0.57648 0.0618,-0.22648 0.0412,-0.22647 0.0309,-0.22648 0.0137,-0.22647 v -0.22991 l -0.0172,-0.22647 -0.0309,-0.22647 -0.0446,-0.22648 -0.0618,-0.22304 -0.0721,-0.22305 -0.0892,-0.21618 -0.10638,-0.21274 -0.11667,-0.20932 -0.2299,-0.34658 -0.42207,-0.55246 -0.1098,-0.14412 -0.10295,-0.21275 -0.18186,-0.30196 -1.32453,-2.19955 -0.45639,-2.30592 -0.15441,-2.30592 -0.003,-0.0618 -0.21961,-2.95103 -0.0755,-1.026 -0.0309,-0.54216 0.0824,-0.33971 -1.30395,-8.82564 -1.44806,-2.2373 -2.97505,-2.92014 -6.21775,-3.7334 -2.61132,-1.91131 -0.15442,-0.86815 -3.89124,-2.38485 -2.3368,-1.05688 -5.33588,-3.37996 -2.91328,-1.61277 -1.38287,-1.63679 -0.90247,-2.72456 -1.60934,-0.4152 -1.69856,-1.71572 -4.64615,-1.22845 -4.76969,-1.87699 -0.81325,-0.67599 -1.14953,-3.31133 0.0515,-5.2947 -2.42602,-2.48779 -0.36373,-0.93335 -2.42259,-0.13382 -8.15995,1.73973 -1.95934,-0.0412 -3.80203,-0.69658 -2.86181,-0.52844 -2.08631,-1.11178 -2.40544,-2.75887 -0.0995,-0.11667 -0.80295,-3.34221 -0.26765,-1.22845 -0.0721,-0.14756 -0.0103,-0.15098 -0.0755,-0.19902 0.024,-0.1304 -0.0686,-0.28137 -0.32255,-0.74119 -0.32942,-0.64168 -0.39461,-0.3706 -0.37746,-0.32941 -0.0789,0.1098 -0.25735,-0.20931 -0.0926,-0.0618 -0.0446,-0.0823 0.0583,-0.0995 -0.79952,-0.47353 -1.59218,-0.59707 -1.51326,-0.38089 -2.11377,-0.40148 -3.95644,-1.46179 -1.0706,-1.17012 -1.15983,-3.14662 -0.98482,-4.52949 -0.5353,-3.29417 -0.69658,-1.45836 -2.43975,-1.26277 -2.53239,-0.0652 -6.0805,2.88926 -9.78644,3.99762 -3.27358,0.1201 -2.21671,-0.35687 -1.79807,-1.33483 -3.74712,-4.67017 -8.72956,-5.23294 -4.52606,-2.08974 -3.88095,-4.05938 -0.36373,1.10835 -0.41863,3.9084 3.87408,0.34658 -0.10637,4.80057 -0.40148,6.24177 -0.0721,2.96476 -0.0172,2.93387 -0.0309,2.85838 -0.11324,2.9476 -0.0446,2.99907 -0.10637,2.95103 -0.1201,2.94417 -0.0686,2.99907 -0.0515,2.98192 0.0824,2.91328 0.0103,0.37403 -5.29127,0.95393 -3.78487,0.67943 -3.76084,0.80982 -3.28388,0.5902 -11.84873,2.12406 0.0137,1.8015 -0.0103,1.72944 -0.003,0.93678 -0.0378,2.65936 0.0172,3.03682 0.007,3.18779 -0.0652,2.81378 -0.0686,3.43486 h 0.36373 l 0.0172,2.82064 0.0309,2.83436 0.007,3.39368 0.0274,3.45545 m 84.23133,62.4246 2.03141,0.003 0.0206,2.48436 -2.07945,-0.003 0.0274,-2.48435"
+    },
+    {
+        "model": "campaign_trail.state",
+        "pk": 14630,
+        "fields": {
+            "name": "Sullivan",
+            "abbr": "S",
+            "electoral_votes": 1,
+            "popular_votes": 3472,
+            "poll_closing_time": 120,
+            "winner_take_all_flg": 1,
+            "election": 13
+        },
+        "d": "m 342.08364,140.53082 -3.59271,11.32372 -0.0858,0.27109 -0.14069,0.44608 8.72956,5.23294 3.74712,4.67017 1.79807,1.33483 2.21671,0.35687 3.27358,-0.1201 9.78644,-3.99762 6.0805,-2.88926 2.53239,0.0652 2.43975,1.26277 0.69658,1.45836 0.5353,3.29417 0.98482,4.52949 1.15983,3.14662 1.0706,1.17012 3.95644,1.46179 2.11377,0.40148 1.51326,0.38089 1.59218,0.59707 0.79952,0.47353 -0.0583,0.0995 0.0446,0.0823 0.0926,0.0618 0.25735,0.20931 0.0789,-0.1098 0.37746,0.32941 0.39461,0.3706 0.32942,0.64168 0.32255,0.74119 0.0686,0.28137 -0.024,0.1304 0.0755,0.19902 0.0103,0.15098 0.0721,0.14756 0.26765,1.22845 0.80295,3.34221 0.0995,0.11667 2.40544,2.75887 2.08631,1.11178 2.86181,0.52844 3.80203,0.69658 1.95934,0.0412 8.15995,-1.73973 2.42259,0.13382 0.36373,0.93335 2.42602,2.48779 -0.0515,5.2947 1.14953,3.31133 0.81325,0.67599 4.76969,1.87699 4.64615,1.22845 1.69856,1.71572 1.60934,0.4152 0.0789,-0.0103 16.81744,0.0274 -0.0515,-0.76864 0.007,-4.74567 -0.14069,-15.05026 -0.007,-0.24706 v -0.11324 l 33.40155,0.65541 0.97109,0.0172 21.7141,0.43579 0.13039,-6.53002 30.36817,-0.20588 0.56275,-0.003 -0.0549,-4.4643 v -1.90101 l -0.60736,-19.08562 -30.88288,0.15442 0.30196,13.01198 -15.78115,0.57992 -0.0721,-4.75597 -5.33587,-0.10294 v -5.75794 l -0.8407,-0.007 0.43236,-25.78377 -1.55787,-12.81296 -2.31965,-5.49029 -1.6917,-2.82407 -12.25021,-19.291502 -14.8375,-24.91562 -40.56638,0.06177 -3.68879,0.106374 -0.0343,-2.861813 0.024,-3.146623 0.30196,-18.759633 -2.27847,0.02402 -6.75648,0.06177 -3.08486,0.03431 -0.82011,-0.0069 -16.54636,0.130394 -3.1878,0.05833 -57.78873,0.01029 -26.64163,0.03088 h -6.69815 l -18.74934,0.04118 -0.39805,0.0034 -1.05345,0.0034 -17.41794,-24.912189 -0.99855,-0.0034 -25.8421,-0.06177 -6.69129,-0.01373 0.7755,1.351984 2.63534,4.9893 3.87065,6.214322 7.14081,12.548743 8.59917,-0.03775 5.80255,-0.01716 3.67163,-0.02059 -0.024,5.685881 v 0.734327 l -0.0206,3.318193 -0.0515,5.284404 0.0206,3.695651 -0.007,6.180007 0.0309,6.022162 3.86723,-0.370595 3.45202,0.0069 3.53437,0.03431 3.62359,0.03088 -0.0412,5.541761 0.007,6.11481 -0.0721,7.621208 -3.40741,-0.05147 2.27504,3.994185 3.18436,5.586369 2.07602,3.3628 3.03338,5.29813 2.41916,4.02507 2.22357,3.95644 16.08998,0.0789 2.3471,0.0378 2.10347,0.0309 4.22066,0.0515 9.89624,0.16471 4.02507,0.0515 -0.14755,-4.51919 -0.0721,-2.36769 -0.0103,-1.65052 0.003,-1.29708 3.46917,-0.13725 7.02071,-0.0995 3.83291,-0.0446 15.24585,-0.0995 9.04525,-0.0652 -2.37112,7.46679 -3.7231,11.70461 -4.5741,14.41544 m 70.26884,-50.29448 31.85055,-0.236769 0.6005,24.493559 0.17157,6.28981 0.19216,9.13104 -32.81478,0.0377 V 90.23634"
+    }
+]
+
+campaignTrail_temp.issues_json = [
+    {
+        "model": "campaign_trail.issue",
+        "pk": 49,
+        "fields": {
+            "name": "Raccoons",
+            "description": "How overrun by Raccoons is this part of Pawnee?",
+            "stance_1": "It's Bad",
+            "stance_desc_1": "'",
+            "stance_2": "It's Bad",
+            "stance_desc_2": "'",
+            "stance_3": "It's Bad",
+            "stance_desc_3": "'",
+            "stance_4": "Meh",
+            "stance_desc_4": "'",
+            "stance_5": "Doing Fine",
+            "stance_desc_5": "'",
+            "stance_6": "Doing Fine",
+            "stance_desc_6": "'",
+            "stance_7": "Doing Fine",
+            "stance_desc_7": "'",
+            "election": 13
+        }
+    },
+    {
+        "model": "campaign_trail.issue",
+        "pk": 50,
+        "fields": {
+            "name": "Trust",
+            "description": "How much trust in the City Government does this part of Pawnee have?",
+            "stance_1": "Not Much",
+            "stance_desc_1": "'",
+            "stance_2": "Not Much",
+            "stance_desc_2": "'",
+            "stance_3": "Mixed",
+            "stance_desc_3": "'",
+            "stance_4": "Mixed",
+            "stance_desc_4": "'",
+            "stance_5": "Mixed",
+            "stance_desc_5": "'",
+            "stance_6": "Alot",
+            "stance_desc_6": "'",
+            "stance_7": "Alot",
+            "stance_desc_7": "'",
+            "election": 13
+        }
+    },
+    {
+        "model": "campaign_trail.issue",
+        "pk": 51,
+        "fields": {
+            "name": "Slavery",
+            "description": "",
+            "stance_1": "Supports",
+            "stance_desc_1": "'",
+            "stance_2": "Supports",
+            "stance_desc_2": "'",
+            "stance_3": "Supports",
+            "stance_desc_3": "'",
+            "stance_4": "Moderate",
+            "stance_desc_4": "'",
+            "stance_5": "Moderate",
+            "stance_desc_5": "'",
+            "stance_6": "No Expansion",
+            "stance_desc_6": "'",
+            "stance_7": "Abolitionist",
+            "stance_desc_7": "'",
+            "election": 13
+        }
+    }
+]
+
+campaignTrail_temp.state_issue_score_json = [
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14605,
+        "fields": {
+            "state": 14597,
+            "issue": 49,
+            "state_issue_score": -0.35,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14606,
+        "fields": {
+            "state": 14597,
+            "issue": 50,
+            "state_issue_score": 0.6,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14607,
+        "fields": {
+            "state": 14597,
+            "issue": 51,
+            "state_issue_score": 0,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14616,
+        "fields": {
+            "state": 14608,
+            "issue": 49,
+            "state_issue_score": -0.8,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14617,
+        "fields": {
+            "state": 14608,
+            "issue": 50,
+            "state_issue_score": -0.65,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14618,
+        "fields": {
+            "state": 14608,
+            "issue": 51,
+            "state_issue_score": 0,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14627,
+        "fields": {
+            "state": 14619,
+            "issue": 49,
+            "state_issue_score": 0.75,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14628,
+        "fields": {
+            "state": 14619,
+            "issue": 50,
+            "state_issue_score": -0.35,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14629,
+        "fields": {
+            "state": 14619,
+            "issue": 51,
+            "state_issue_score": 0,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14638,
+        "fields": {
+            "state": 14630,
+            "issue": 49,
+            "state_issue_score": 0,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14639,
+        "fields": {
+            "state": 14630,
+            "issue": 50,
+            "state_issue_score": 0.4,
+            "weight": 1.5
+        }
+    },
+    {
+        "model": "campaign_trail.state_issue_score",
+        "pk": 14640,
+        "fields": {
+            "state": 14630,
+            "issue": 51,
+            "state_issue_score": 0,
+            "weight": 1.5
+        }
+    }
+]
+
+campaignTrail_temp.candidate_issue_score_json = [
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 526,
+        "fields": {
+            "candidate": 131,
+            "issue": 49,
+            "issue_score": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 527,
+        "fields": {
+            "candidate": 131,
+            "issue": 50,
+            "issue_score": 0.6
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 528,
+        "fields": {
+            "candidate": 131,
+            "issue": 51,
+            "issue_score": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 531,
+        "fields": {
+            "candidate": 132,
+            "issue": 49,
+            "issue_score": 0.45
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 532,
+        "fields": {
+            "candidate": 132,
+            "issue": 50,
+            "issue_score": -0.1
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 533,
+        "fields": {
+            "candidate": 132,
+            "issue": 51,
+            "issue_score": 0
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14526,
+        "fields": {
+            "candidate": 14497,
+            "issue": 49,
+            "issue_score": 0
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14527,
+        "fields": {
+            "candidate": 14497,
+            "issue": 50,
+            "issue_score": 0
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14528,
+        "fields": {
+            "candidate": 14497,
+            "issue": 51,
+            "issue_score": 0
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14558,
+        "fields": {
+            "candidate": 14529,
+            "issue": 49,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14559,
+        "fields": {
+            "candidate": 14529,
+            "issue": 50,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14560,
+        "fields": {
+            "candidate": 14529,
+            "issue": 51,
+            "issue_score": 0
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14590,
+        "fields": {
+            "candidate": 14561,
+            "issue": 49,
+            "issue_score": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14591,
+        "fields": {
+            "candidate": 14561,
+            "issue": 50,
+            "issue_score": -0.2
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 14592,
+        "fields": {
+            "candidate": 14561,
+            "issue": 51,
+            "issue_score": 0
+        }
+    }
+]
+
+campaignTrail_temp.running_mate_issue_score_json = [
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 556,
+        "fields": {
+            "candidate": 137,
+            "issue": 49,
+            "issue_score": -0.15
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 557,
+        "fields": {
+            "candidate": 137,
+            "issue": 50,
+            "issue_score": 0.6
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 558,
+        "fields": {
+            "candidate": 137,
+            "issue": 51,
+            "issue_score": 0
+        }
+    }
+]
+
+campaignTrail_temp.candidate_state_multiplier_json = [
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14598,
+        "fields": {
+            "candidate": 131,
+            "state": 14597,
+            "state_multiplier": 0.6
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14599,
+        "fields": {
+            "candidate": 132,
+            "state": 14597,
+            "state_multiplier": 1.13
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14600,
+        "fields": {
+            "candidate": 14497,
+            "state": 14597,
+            "state_multiplier": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14601,
+        "fields": {
+            "candidate": 14529,
+            "state": 14597,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14602,
+        "fields": {
+            "candidate": 14561,
+            "state": 14597,
+            "state_multiplier": 0.07
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14609,
+        "fields": {
+            "candidate": 131,
+            "state": 14608,
+            "state_multiplier": 0.6
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14610,
+        "fields": {
+            "candidate": 132,
+            "state": 14608,
+            "state_multiplier": 1.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14611,
+        "fields": {
+            "candidate": 14497,
+            "state": 14608,
+            "state_multiplier": 0.65
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14612,
+        "fields": {
+            "candidate": 14529,
+            "state": 14608,
+            "state_multiplier": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14613,
+        "fields": {
+            "candidate": 14561,
+            "state": 14608,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14620,
+        "fields": {
+            "candidate": 131,
+            "state": 14619,
+            "state_multiplier": 0.65
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14621,
+        "fields": {
+            "candidate": 132,
+            "state": 14619,
+            "state_multiplier": 1.1
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14622,
+        "fields": {
+            "candidate": 14497,
+            "state": 14619,
+            "state_multiplier": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14623,
+        "fields": {
+            "candidate": 14529,
+            "state": 14619,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14624,
+        "fields": {
+            "candidate": 14561,
+            "state": 14619,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14631,
+        "fields": {
+            "candidate": 131,
+            "state": 14630,
+            "state_multiplier": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14632,
+        "fields": {
+            "candidate": 132,
+            "state": 14630,
+            "state_multiplier": 1
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14633,
+        "fields": {
+            "candidate": 14497,
+            "state": 14630,
+            "state_multiplier": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14634,
+        "fields": {
+            "candidate": 14529,
+            "state": 14630,
+            "state_multiplier": 0.07
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_state_multiplier",
+        "pk": 14635,
+        "fields": {
+            "candidate": 14561,
+            "state": 14630,
+            "state_multiplier": 0.09
+        }
+    }
+]
+
+campaignTrail_temp.answer_score_global_json = [
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14647,
+        "fields": {
+            "answer": 14646,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "global_multiplier": -1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14648,
+        "fields": {
+            "answer": 14488,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "global_multiplier": -25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14649,
+        "fields": {
+            "answer": 14487,
+            "candidate": 132,
+            "affected_candidate": 131,
+            "global_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14657,
+        "fields": {
+            "answer": 14487,
+            "candidate": 14497,
+            "affected_candidate": 131,
+            "global_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14658,
+        "fields": {
+            "answer": 14487,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "global_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14663,
+        "fields": {
+            "answer": 14494,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "global_multiplier": -1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14684,
+        "fields": {
+            "answer": 14488,
+            "candidate": 14497,
+            "affected_candidate": 14497,
+            "global_multiplier": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14690,
+        "fields": {
+            "answer": 14686,
+            "candidate": 131,
+            "affected_candidate": 132,
+            "global_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14695,
+        "fields": {
+            "answer": 14693,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "global_multiplier": 0.1
+        }
+    }
+]
+
+campaignTrail_temp.answer_score_issue_json = []
+
+campaignTrail_temp.answer_score_state_json = [
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14653,
+        "fields": {
+            "answer": 14487,
+            "state": 14597,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14654,
+        "fields": {
+            "answer": 14487,
+            "state": 14608,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14655,
+        "fields": {
+            "answer": 14487,
+            "state": 14619,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14656,
+        "fields": {
+            "answer": 14487,
+            "state": 14630,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14668,
+        "fields": {
+            "answer": 14494,
+            "state": 14597,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14669,
+        "fields": {
+            "answer": 14494,
+            "state": 14608,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14670,
+        "fields": {
+            "answer": 14494,
+            "state": 14619,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14671,
+        "fields": {
+            "answer": 14494,
+            "state": 14630,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14678,
+        "fields": {
+            "answer": 14488,
+            "state": 14597,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14679,
+        "fields": {
+            "answer": 14488,
+            "state": 14608,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14680,
+        "fields": {
+            "answer": 14488,
+            "state": 14619,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14681,
+        "fields": {
+            "answer": 14488,
+            "state": 14630,
+            "candidate": 131,
+            "affected_candidate": 131,
+            "state_multiplier": -25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14682,
+        "fields": {
+            "answer": 14488,
+            "state": 14608,
+            "candidate": 14497,
+            "affected_candidate": 14497,
+            "state_multiplier": 1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14683,
+        "fields": {
+            "answer": 14488,
+            "state": 14597,
+            "candidate": 14497,
+            "affected_candidate": 14497,
+            "state_multiplier": 1
+        }
+    }
+]
+
+campaignTrail_temp.answer_feedback_json = [
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14489,
+        "fields": {
+            "answer": 14487,
+            "candidate": 131,
+            "answer_feedback": "All right, we'll be in touch."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14490,
+        "fields": {
+            "answer": 14488,
+            "candidate": 131,
+            "answer_feedback": "Well, uh, sorry then, Ms. Knope. We can't risk that getting out. Your secret is safe with us, though."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14672,
+        "fields": {
+            "answer": 14494,
+            "candidate": 131,
+            "answer_feedback": "Or so you thought. Your friends surprise you with a campaign relaunch, with all of them serving in respective campaign staff jobs. Let's do this!"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14673,
+        "fields": {
+            "answer": 14643,
+            "candidate": 131,
+            "answer_feedback": "This did not work... at all. You just come off as aggressive and mean, while Bobby continues to seem innocent. And what the hell did Brandi Maxxxx do to you? I kind of like her films."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14674,
+        "fields": {
+            "answer": 14642,
+            "candidate": 131,
+            "answer_feedback": "This does great things for the campaign, and you see your numbers go up across the board. Just remember to also contrast yourself with Bobby every one in awhile"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14675,
+        "fields": {
+            "answer": 14644,
+            "candidate": 131,
+            "answer_feedback": "This paints a nice contrast between you and Bobby. You'll definitely have to go after Brandi at some point considering her nice block of votes (among other nice things she has), but now was probably not the time."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14688,
+        "fields": {
+            "answer": 14687,
+            "candidate": 131,
+            "answer_feedback": "<p>'The final call is up to you Leslie, so whatever you say, I guess.\"</p><p>The ad didn't really make any ripples in the water, which is desperately what your campaign needs right now. People like what they're hearing, but it needs more contrast between you and the other candidates."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14689,
+        "fields": {
+            "answer": 14686,
+            "candidate": 131,
+            "answer_feedback": "<p><b>Boooobbbbyyyyyy Neewwwwwwporrrttttt's never had a real job in his life...</b></p><p>To your surprise, this gives you some ground in the polls. Still, you think there might've been a nicer and better way to do this."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14691,
+        "fields": {
+            "answer": 14685,
+            "candidate": 131,
+            "answer_feedback": "Well, this got fun, bad, ugly, and then great. Your group's ad was lackluster and never actually stated that you were running for City Council, while Ben's ad was mean and aggressive. Despite this, your team thinks Ben's ad is better.  As Ben is about to deliver the commercial to the television station, you run in and tackle him, ending in no ad being ran. After this, you and Ben talk for a good while, and make a compromise ad, which compares a surprisingly articulate ten year old Leslie to an unsurprisingly idiotic modern Bobby Newport, and upload it to YouTube, which racks up good views and angers Bobby,"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14694,
+        "fields": {
+            "answer": 14693,
+            "candidate": 131,
+            "answer_feedback": "No one knows what happened that night, but the course of this election is starting to shift, and everyone can tell."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14697,
+        "fields": {
+            "answer": 14496,
+            "candidate": 131,
+            "answer_feedback": "Long story short, we don't know how this affected your polling. Long story long, the trial was going well for you until the final witness revealed you had bribed him to keep your relationship quiet. Ben resigned from his job as Assistant City Manager and took responsibility for all wrongdoing so you wouldn't get fired. You ended up with a two week suspension. Moral of the story? Ben's a keeper."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14698,
+        "fields": {
+            "answer": 14593,
+            "candidate": 131,
+            "answer_feedback": "<p>\"I can assure you that if you follow this campaign, it will be interesting!\"</p><p>\"It sure will be! Ladies and Gentlemen I'm Pistol Pete and around here I'm a Pawnee legend!  A vote for Leslie... is a slam dunk.\"</p><p>Pete then attempted to do a slam dunk on the hockey rink, which failed miserably. Despite the fact that this is a disaster, you have a previously untapped charm, which breaks a lot of voters previous notions about your elite, robotic way of campaigning. This was... good? I guess?"
+        }
+    }
+]
+
+campaignTrail_temp.candidate_image_url = "https://i.imgur.com/6ReQ4B5.png";
+campaignTrail_temp.running_mate_image_url = "https://i.imgur.com/uUnefhk.png";
+campaignTrail_temp.candidate_last_name = "Knope";
+campaignTrail_temp.running_mate_last_name = "2012!";
+
+
+
+campaignTrail_temp.jet_data = [{
+    "banner_enabled": true,
+    "banner_data": {
+        "canName": "Knope",
+        "runName": "2012!",
+        "canImage": "https://i.imgur.com/6ReQ4B5.png",
+        "runImage": "https://i.imgur.com/uUnefhk.png"
+    },
+    "nicknames": {
+        "131": "les",
+        "132": "new",
+        "14497": "max",
+        "14529": "fest",
+        "14561": "man"
+    },
+    "mapping_enabled": true,
+    "mapping_data": {
+        "electionPk": "13",
+        "mapSvg": "",
+        "x": "2",
+        "y": 925,
+        "dx": "-500",
+        "dy": "-254"
+    },
+    "cyoa_enabled": true,
+    "cyoa_data": {
+        "1770396427167": {
+            "answer": 14488,
+            "question": 14645,
+            "id": 1770396427167
+        }
+    },
+    "cyoa_variables": {},
+    "cyoa_variable_effects": {},
+    "cyoa_question_swaps": {
+        "1770431494022": {
+            "id": 1770431494022,
+            "triggers": [
+                14685
+            ],
+            "conditions": [],
+            "conditionOperator": "AND",
+            "swaps": [
+                {
+                    "pk1": 14692,
+                    "pk2": 14480
+                }
+            ]
+        }
+    },
+    "cyoa_answer_swaps": {},
+    "endings_enabled": false,
+    "ending_data": {
+        "1770397732160": {
+            "id": 1770397732160,
+            "variable": "1",
+            "operator": "==",
+            "amount": "0",
+            "endingImage": "",
+            "endingText": "<style>\n  .ending-scroll {\n    max-height: 260px;\n    overflow-y: scroll;\n    padding: 20px; /* for readability */\n    background-color: white; /* white box background */\n    border-radius: 8px; /* rounded corners */\n    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* subtle shadow */\n    color: black; /* all text black by default */\n  }\n\n  #page2 .ending-scroll {\n    font-family: 'Linux Libertine', Georgia, serif;\n  }\n\n  #page1 .ending-scroll {\n    color: white;\n    background-color: #151515;\n  }\n\n  .ending-page {\n    display: none;\n  }\n\n  /* Page 1 shows by default */\n  #page1 {\n    display: block;\n  }\n\n  /* Show targeted page */\n  .ending-page:target {\n    display: block;\n  }\n\n  /* Hide page 1 when page 2 is active */\n  #page2:target ~ #page1 {\n    display: none;\n  }\n\n  .next-button {\n    display: inline-block;\n    margin-top: 15px;\n    padding: 6px 12px;\n    border: 1px solid #444;\n    text-decoration: none;\n    font-weight: bold;\n    color: black;\n    background-color: #f0f0f0;\n  }\n\n  .next-button:hover {\n    background-color: #ddd;\n  }\n</style>\n\n<!-- PAGE 2 MUST COME FIRST -->\n<div id=\"page2\" class=\"ending-page\">\n  <div class=\"ending-scroll\">\n<table border=\"1\" style=\"border-collapse: collapse; width: 100%; text-align: left; font-family: Arial, sans-serif;\">\n<thead style=\"background-color: #f8f9fa;\">\n    \n          <div style=\"display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Linux Libertine', Georgia, serif;\">\n            <div style=\"display: flex; align-items: center;\">\n              <img src=\"https://pngimg.com/uploads/wikipedia/wikipedia_PNG40.png\" alt=\"Wikipedia logo\" style=\"height: 40px; margin-right: 12px;\">\n              <div style=\"font-size: 12px; color: #555;\">\n                <span style=\"margin-right: 8px;\"><strong>Read</strong></span>\n                <span style=\"margin-right: 8px;\">Edit</span>\n                <span style=\"margin-right: 8px;\">View history</span>\n                <span style=\"margin-right: 8px;\">Tools</span>\n              </div>\n            </div>\n            <div style=\"font-size: 12px; color: #555;\">\n              <span style=\"margin-right: 8px;\">Add languages</span>\n              <span style=\"margin-right: 8px;\">Create account</span>\n              <span>Log in</span>\n            </div>\n          </div>\n        \n          <h1 style=\"font-family: 'Linux Libertine', Georgia, serif; font-size: 30px; font-weight: normal; border-bottom: 1px solid #a2a9b1; padding-bottom: 8px; margin-top: 0;\">List of presidents of the United States</h1>\n        \n          <table style=\"width:100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 88%; text-align: center; border: 1px solid #a2a9b1;\">\n\n    <tr>\n                <th style=\"padding: 8px; border: 1px solid #a2a9b1;\">No.</th>\n                <th style=\"padding: 8px; border: 1px solid #a2a9b1;\">Portrait</th>\n                <th style=\"padding: 8px; border: 1px solid #a2a9b1;\">Name</th>\n                <th style=\"padding: 8px; border: 1px solid #a2a9b1;\">Term</th>\n                <td style=\"padding: 2px; border: 1px solid #a2a9b1; border-right: none;\"></td>\n                <th style=\"padding: 8px; border: 1px solid #a2a9b1; border-left: none;\">Party  </th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td><h4>1<h4></td>\n      <td><img src=\"https://i.imgur.com/j6wlnBU.png\" alt=\"Washington\" style=\"width:60px;\"></td>\n      <td><a href=\"https://en.wikipedia.org/wiki/George_Washington\">George Washington</a></td>\n      <td>1789–1797</td>\n      <td bgcolor=\"#808080\"> </td>\n      <td>Independent</td>\n    </tr>\n    <tr>\n      <td><h4>2<h4></td>\n      <td><img src=\"https://i.imgur.com/88V56NT.png\" alt=\"Adams\" style=\"width:60px;\"></td>\n      <td><a href=\"https://en.wikipedia.org/wiki/John_Adams\">John Adams</a></td>\n      <td>1797–1801</td>\n      <td bgcolor=\"#A0522D\"> </td>\n      <td>Federalist</td>\n    </tr>\n    <tr>\n      <td><h4>3<h4></td>\n      <td><img src=\"https://i.imgur.com/xNFD9KL.png\" alt=\"Burr\" style=\"width:60px;\"></td>\n      <td><a href=\"https://en.wikipedia.org/wiki/Aaron_Burr\">Aaron Burr</a></td>\n      <td>1801–1805</td>\n      <td bgcolor=\"#006400\"> </td>\n      <td>Democratic-Republican</td>\n    </tr>\n    <tr>\n      <td><h4>4<h4></td>\n      <td><img src=\"https://i.imgur.com/WFq6pR5.png\" alt=\"Hamilton\" style=\"width:60px;\"></td>\n      <td><a href=\"https://en.wikipedia.org/wiki/Alexander_Hamilton\">Alexander Hamilton</a></td>\n      <td>1805–1809</td>\n      <td bgcolor=\"#A0522D\"> </td>\n      <td>Federalist</td>\n    </tr>\n    <tr>\n      <td><h4>5<h4></td>\n      <td><img src=\"https://i.imgur.com/mYizuFx.png\" alt=\"Burr\" style=\"width:60px;\"></td>\n      <td><a href=\"https://en.wikipedia.org/wiki/Aaron_Burr\">Aaron Burr</a></td>\n      <td>1809–1813</td>\n      <td bgcolor=\"#006400\"> </td>\n      <td>Democratic-Republican</td>\n    </tr>\n  </tbody>\n</table>\n\n    <a href=\"#page1\" class=\"next-button\">← Back</a>\n  </div>\n</div>\n\n<!-- PAGE 1 -->\n<div id=\"page1\" class=\"ending-page\">\n  <div class=\"ending-scroll\">\n    <img src=\"https://i.imgur.com/6mfKlnF.png\" alt=\"Old Faithful\" style=\"width:695px;height:236px;\">\n\n    <p><h2>Biggest Fear</h2></p>\n\n    <p><h3>The first excerpt from <i>The Time Never Comes</i></h3></p>\n\n    <p><h3>By James David Vance</h3></p>\n\n    <p>Before I ruled out a run for Senate, I had taken a lot of time to research the presidency of Alexander Hamilton. Let's just say it was much more interesting than what they taught you in school.</p>\n\n    <p>This is a guy that never even wanted to become President, but ran just because he didn't want his mortal enemy to stay in office. I am glad that I was not imbued with that level of pettiness.</p>\n\n    <p>Nothing really went right for Hamilton once he had won, and he didn't even try to run for a second term when the time came. When I think about why I ended up never running for Senate, I think about Hamilton.</p>\n\n    <p>Who knows. Maybe one day I'll run for some office and end up nothing like the guy. Or maybe I'll end up worse. That's my biggest fear.</p>\n\n    <a href=\"#page2\" class=\"next-button\">Next →</a>\n  </div>\n</div>"
+        }
+    }
+}
+]
+

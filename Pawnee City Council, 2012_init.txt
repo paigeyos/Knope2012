@@ -1,0 +1,579 @@
+document.getElementById("inner_window_1").children[0].innerHTML=`<h3>Do you have what it takes to be a Pawnee City Councillor?</h3>`
+
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 20,
+        "fields": {
+            "year": 2016,
+            "display_year": "Pawnee City Council, 2012",
+            "summary": "<p>As the 2012 city council race begins, Pawnee faces rising costs, public safety concerns, and lots of raccoons. Candidates must argue how to restore trust in city government and improve daily life across the city to win this election.</p> <ul><li>Leslie Knope aims to start a grassroots movement after losing her professional campaign advisors, with bold plans for the future of Pawnee.\n</li><li>Bobby Newport, the heir to the Sweetums fortune, hopes to set forth a political career with this election. Why's  he running? No one knows, but he's practically guarenteed to win, unless someone can rally an opposition against him.</li></ul>",
+            "image_url": "https://i.imgur.com/RbyDywY.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://i.imgur.com/g5AKcH8.png",
+            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
+        }
+    }
+]
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 20,
+        "year": 2016,
+        "is_premium": 0,
+        "display_year": "Pawnee City Council, 2012"
+    }
+]
+
+campaignTrail_temp.credits = "OneCom and Impressive_Plant4418"
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 15,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+]
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 131,
+        "fields": {
+            "first_name": "Leslie",
+            "last_name": "Knope",
+            "election": 20,
+            "party": "Independent",
+            "state": "Deputy Director of Parks and Recreation",
+            "priority": 1,
+            "description": "<p><B>Pawnee runs in my veins.</B></p> <p>I was born here. Yes, okay, fine, technically I was born in Eagleton. Nice work, smartypants. The point is, I have lived in Pawnee all my life, and I love it. I grew up here. I was educated here. I made friends here. I fell off my bike here and scraped my knee here. I ate my first waffle here (thanks, JJ!) - and will eat my last one here, too. I fell in love here. I work here. I live here. 24 hours a day, I live for Pawnee.</p>\n\n<p>I want to lead this great city into the future. I can see its future as clearly as you read this sentence, right now, in this moment.</p>\n\n<p>I'm Leslie Knope, and I'm running for City Council in Pawnee, Indiana.</p>",
+            "color_hex": "#154b7d",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://i.imgur.com/xPpzXVO.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 132,
+        "fields": {
+            "first_name": "Bobby",
+            "last_name": "Newport",
+            "election": 20,
+            "party": "Independent",
+            "state": "Indiana",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#7d1c15",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 50001,
+        "fields": {
+            "first_name": "Leslie",
+            "last_name": "mate",
+            "election": 20,
+            "party": "Turbo Team",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 14497,
+        "fields": {
+            "first_name": "Brandi",
+            "last_name": "Maxxxx",
+            "election": 20,
+            "party": "Independent",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#ac538b",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 14529,
+        "fields": {
+            "first_name": "Fester",
+            "last_name": "Trim",
+            "election": 20,
+            "party": "Independent",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#c39737",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 14561,
+        "fields": {
+            "first_name": "Manrico",
+            "last_name": "Della Rosa",
+            "election": 20,
+            "party": "Independent",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#277c50",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    }
+]
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 116085,
+        "fields": {
+            "candidate": 131,
+            "running_mate": 50001
+        }
+    }
+]
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 20,
+        "candidates": [
+            131,
+            132,
+            14497,
+            14529,
+            14561
+        ]
+    }
+]
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 20,
+        "candidates": [
+            131,
+            132,
+            14497,
+            14529,
+            14561
+        ]
+    }
+]
+
+jet_data = {
+    "headerColor": "#005f8f",
+    "windowColor": "#5f9fbf",
+    "containerColor": "#ffffff",
+    "innerWindowColor": "#5f9fbf",
+    "bannerImageUrl": "https://i.imgur.com/skAft8Y.png",
+    "backgroundImageUrl": "https://i.imgur.com/rTk7LnJ.png",
+    "endingTextColor": "#000000",
+    "customQuote": "ABSOLUTELY WE CAN!",
+    "gameTitle": "KNOPE 2012!"
+}
+
+campaignTrail_temp.achievements = {
+  
+  "What I Am Pro" : {
+  "image" : "https://i.imgur.com/VhGtWz6.png",
+  "description" : "As Leslie Knope, run your ad.",
+  "cannotBeCheated" : true
+  },
+
+  "Knope, We Can!" : {
+    "image" : "https://i.imgur.com/PONdw0D.png",
+    "description" : "As Leslie Knope, win.",
+    "cannotBeCheated" : true
+    },
+}
+
+//#startcode
+
+{ 
+  styling = document.createElement("style");
+        document.head.appendChild(styling);
+        
+        styling.innerHTML = `
+        #opponent_selection_id_back {
+            display: none;
+        }
+        `
+        
+        let z = new MutationObserver((mutationsList, observer) => {
+            let runningMateSummary = document.querySelector("#running_mate_summary");
+            if (runningMateSummary) {
+                $("#running_mate_id_button").click();
+                observer.disconnect()
+            }
+        });
+        
+        
+        z.observe(document, { subtree: true, childList: true });
+    }
+
+corrr = '\n              <h2>KNOPE 2012!</h2>\n            ';
+
+bannerlist=["https://i.imgur.com/sjaUUQP.png", "https://i.imgur.com/skAft8Y.png"]
+document.getElementById("header").src = bannerlist[Math.floor((Math.random() * bannerlist.length))]
+
+  bannerArr=0
+
+
+  var changeBanner = () =>
+{
+bannerArr+=1
+document.getElementById("header").src=bannerlist[bannerArr % bannerlist.length]
+}
+document.getElementById("header").src=bannerlist[0]
+footer = $(".footer")[0]
+var button = document.createElement("button") // <button onclick="changeBanner()" style="font-weight: bold; height:19.49px; position: static; right: 770px; top: 0px;">Change banner</button>
+button.style = `font-weight: bold; height:19.49px; position: static; right: 770px; top: 0px;`
+button.innerHTML = "Change banner"
+footer.insertBefore(button, footer.firstChild);
+button.onclick = changeBanner;
+
+campaignTrail_temp.HomeStateText = "Current Position:"
+
+campaignTrail_temp.modBoxTheme = {
+     "header_color": "#005f8f",
+     "header_text_color": "#ffffff",
+     "description_text_color": "#000000",
+     "description_background_color": "#ffffff",
+     "main_color": "#0070aa",
+     "secondary_color": "#005f8f",
+     "ui_text_color": "#ffffff"
+}
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#005f8f";
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#5f9fbf";
+
+document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+
+$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+
+$(".container")[0].style.backgroundColor = "#ffffff";
+
+document.getElementById("header").src = "https://i.imgur.com/skAft8Y.png";
+
+document.body.background = "https://i.imgur.com/ogb79Sp.png";
+
+document.body.style.backgroundSize = "99.4% auto"
+
+document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#5f9fbf!important;}</style>";
+
+const style = document.createElement('style');
+style.innerHTML = `
+
+    select {
+    background: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #151515;
+    border: ridge 2px #151515;
+    }
+
+    #election_summary,
+    #candidate_summary,
+    .person_summary {
+    background: #f8fafd;
+    border-radius: 0.2em;
+    line-height: 1.45;
+    }
+
+    #election_summary p {
+    margin: 1em 1em 1em .5em;
+    }
+
+    .container {
+    font-family: 'Trebuchet MS', sans-serif;
+    }
+
+    .inner_window_w_desc {
+    height: 31.56rem;
+    }
+
+    #election_summary {
+    font-family: 'Trebuchet MS', sans-serif;
+    padding-top: 0.2rem;
+    padding-right: 1rem;
+    text-align: left;
+    font-size: 14px;
+    }
+
+    #election_image {
+    float: left;
+    margin: 1em;
+    margin-bottom: 4rem;
+    }
+    
+    #election_image img {
+    outline: 3px #0070aa solid;
+    border-radius: 7px solid #0070aa;
+    }
+
+    #election_description_window {
+    font-family: 'Trebuchet MS', sans-serif;
+    display: flex;
+    height: 87%;
+    background-color: #F8F8F8;
+    margin: 1em;
+    border-style: double;
+    border-color: #C9C9C9;
+    }
+
+    #election_id_button {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-top: 4rem;
+    }
+
+    #credits {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-bottom: 1em;
+    color: white;
+    font-size: 16px;
+    }
+
+    .inner_window_w_desc h3 {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin: 0;
+    margin-bottom: 3px;
+    color: white;
+    font-size: 17px;
+    }
+
+    .game_header {
+    font-family: 'Trebuchet MS', sans-serif;
+    }
+
+    .person_summary ul {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-bottom: 2px;
+    font-size: 14px;
+    }
+
+    #candidate_summary p {
+    margin-top: 0rem;
+    }
+
+    .person_image {
+    margin: 1.2em 1em 3rem;
+    }
+
+    button {
+    background: white;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #151515;
+    border: ridge 2px #151515;
+    }
+
+    .inner_window_question h3 {
+    font-family: 'Trebuchet MS', sans-serif;
+    padding: 3px;
+    background-color: #0070aa;
+    color: white;
+    }
+
+    #results_container > .person_image {
+    position: sticky;
+    top: 1rem;
+    float: left;
+    margin: 1.2em 1em 5rem;
+    border: ridge 3px white;
+    height: 250px;
+    }
+
+    #results_container {
+    font-family: 'Trebuchet MS', sans-serif;
+    overflow: auto;
+    height: 85%;
+    }
+
+    #game_window {
+    background-color: rgb(204, 204, 204);
+    color: black;
+    background-size: cover;
+    }
+
+    #map_container {
+    border-style: solid;
+    border-color: #c9c9c9;
+    background-color: white;
+    }
+
+    #state_result_container {
+    background-color: transparent;
+    }
+
+    #question_form label:hover {
+    background: rgb(238, 238, 238);
+    font-weight: normal;
+    font-size: 1em;
+    cursor: pointer;
+    text-decoration: underline dotted #151515;
+    }
+
+    #question_form input[type="radio"]:checked + label {
+    background: rgb(238, 238, 238);
+    font-weight: bold;
+    font-size: 1em;
+    text-decoration: underline dotted black;
+    }
+
+    .overlay_window_content {
+    height: auto;
+    font-weight: 700;
+    }
+
+    #campaign_sign {
+    background-image: url("https://i.imgur.com/jfE4ytu.png");
+    background-size: cover;
+    border-color: #c9c9c9;    
+    border-width: .01em;
+    margin: 0 auto;
+    background-position: center;
+    width: 100%; 
+    height: 104px; 
+    margin-left: -0.07em;
+    }
+    
+    #campaign_sign p {
+    color: rgb(0 0 0 / 0%);
+    }
+    
+    .inner_window_sign_display {
+    margin: 0;
+    margin-right: 0px;
+    margin-left: 0px;
+    height: 25%;
+    position: relative;
+    width: 35%;
+    height: 28%;
+    margin-left: auto;
+    margin-right: auto;
+    border-style: double;
+    border-color: #C9C9C9;
+    }
+
+    .overlay_window {
+    height: auto;
+    }
+
+    #ok_button {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-bottom: 6px;
+    }
+
+    #no_feedback_button {
+    font-family: 'Trebuchet MS', sans-serif;
+    margin-bottom: 9px;
+    }
+
+    .overlay_window p {
+    margin-bottom: 0.8em;
+    }
+
+    .visit_text {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: white;
+    }
+
+
+`;
+document.head.appendChild(style);
+
+var playlist = [
+  'https://audio.jukehost.co.uk/BjN2rQfPkweRo9N4Ui0UAQy3LZwkalKb',
+  'https://audio.jukehost.co.uk/VqfVwvVDucf2tfHJA0Vcingd9uUFPd3q',
+];
+
+var currentTrack = 0;
+var music = new Audio(playlist[currentTrack]);
+
+music.play();
+
+// When a song ends, move to the next one
+music.addEventListener('ended', function () {
+  currentTrack++;
+
+  // If at end of playlist, loop back to start
+  if (currentTrack >= playlist.length) {
+    currentTrack = 0;
+  }
+
+  music.src = playlist[currentTrack];
+  music.play();
+});
+
+//#endcode
